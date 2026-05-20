@@ -6,7 +6,7 @@
 
 <body>
 
-<h1 align="center">🏬 Power BI Zudio Stores Performance Dashboard</h1>
+<h1 align="center">🏬 Power BI: Zudio Stores Performance Dashboard</h1>
 
 <h2>📌 Project Overview</h2>
 <p>
